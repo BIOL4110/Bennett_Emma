@@ -2,3 +2,5 @@
 Emma's coursework for BIOL4110
 
 [worksheet 1](https://github.com/BIOL4110/Bennett_Emma/blob/main/Worksheets/worksheet_a01.ipynb)
+
+[worksheet 2](https://github.com/BIOL4110/Bennett_Emma/blob/main/Worksheets/worksheet_a02.ipynb)
