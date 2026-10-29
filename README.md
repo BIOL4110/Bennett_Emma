@@ -6,3 +6,5 @@ Emma's coursework for BIOL4110
 [worksheet 2](https://github.com/BIOL4110/Bennett_Emma/blob/main/Worksheets/worksheet_a02.ipynb)
 
 [worksheet 3](https://github.com/BIOL4110/Bennett_Emma/blob/main/Worksheets/worksheet_a03.ipynb)
+
+[worksheet 4](https://github.com/BIOL4110/Bennett_Emma/blob/main/Worksheets/worksheet_a04.ipynb)
