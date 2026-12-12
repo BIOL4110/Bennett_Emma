@@ -10,3 +10,5 @@ Emma's coursework for BIOL4110
 [worksheet 4](https://github.com/BIOL4110/Bennett_Emma/blob/main/Worksheets/worksheet_a04.ipynb)
 
 [worksheet 5](https://github.com/BIOL4110/Bennett_Emma/blob/main/Worksheets/worksheet_a05.ipynb)
+
+[reflection](https://github.com/BIOL4110/Bennett_Emma/blob/main/reflection.md)
